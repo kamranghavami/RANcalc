@@ -1,0 +1,72 @@
+[
+  {
+    "band": "n257",
+    "range": "FR2",
+    "ul_low_mhz": 26500.0,
+    "ul_high_mhz": 29500.0,
+    "dl_low_mhz": 26500.0,
+    "dl_high_mhz": 29500.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "n258",
+    "range": "FR2",
+    "ul_low_mhz": 24250.0,
+    "ul_high_mhz": 27500.0,
+    "dl_low_mhz": 24250.0,
+    "dl_high_mhz": 27500.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "n259",
+    "range": "FR2",
+    "ul_low_mhz": 39500.0,
+    "ul_high_mhz": 43500.0,
+    "dl_low_mhz": 39500.0,
+    "dl_high_mhz": 43500.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "n260",
+    "range": "FR2",
+    "ul_low_mhz": 37000.0,
+    "ul_high_mhz": 40000.0,
+    "dl_low_mhz": 37000.0,
+    "dl_high_mhz": 40000.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "n261",
+    "range": "FR2",
+    "ul_low_mhz": 27500.0,
+    "ul_high_mhz": 28350.0,
+    "dl_low_mhz": 27500.0,
+    "dl_high_mhz": 28350.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "n262",
+    "range": "FR2",
+    "ul_low_mhz": 47200.0,
+    "ul_high_mhz": 48200.0,
+    "dl_low_mhz": 47200.0,
+    "dl_high_mhz": 48200.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "n263",
+    "range": "FR2",
+    "ul_low_mhz": 57000.0,
+    "ul_high_mhz": 71000.0,
+    "dl_low_mhz": 57000.0,
+    "dl_high_mhz": 71000.0,
+    "duplex": "TDD",
+    "notes": "Note 1"
+  }
+]

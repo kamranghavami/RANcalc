@@ -1,0 +1,32 @@
+{
+  "FR1": {
+    "1": "This band is applicable in China only.",
+    "2": "Variable duplex operation does not enable dynamic variable duplex configuration by the network, and is used such that DL and UL frequency ranges are supported independently in any valid frequency range for the band.",
+    "3": "This band is restricted to operation with shared spectrum channel access as defined in TS 37.213 [20].",
+    "4": "This band is applicable only in countries/regions designating this band for shared-spectrum access use subject to country-specific conditions.",
+    "5": "The requirements for this band are applicable only where no other NR or E-UTRA TDD operating band(s) are used within the frequency range of this band in the same geographical area. For scenarios where other NR or E-UTRA TDD operating band(s) are used within the frequency range of this band in the same geographical area, special co-existence requirements may apply that are not covered by the 3GPP specifications.",
+    "6": "UL operation is restricted to 1627.5 – 1637.5 MHz and 1646.5 – 1656.5 MHz per FCC Order DA 20-48 [25].",
+    "7": "DL operation is restricted to 1526-1536 MHz frequency range. UL operation is restricted to 1627.5 – 1637.5 MHz and 1646.5 – 1656.5 MHz per FCC Order 20-51 [24].",
+    "8": "Void",
+    "9": "Operating band n200 is a reserved value.",
+    "10": "This band is applicable to CEPT countries subject to ECC Decision (20)02 [21], for the RMR application.",
+    "11": "In the USA this band is restricted to 3450 – 3550 MHz and 3700 – 3980 MHz. In Canada this band is restricted to 3450 – 3650 MHz and 3650 – 3980 MHz.",
+    "12": "This TDD band is not applicable to SBFD operation."
+  },
+  "FR2": {
+    "1": "This TDD band is not applicable to SBFD operation."
+  },
+  "FR1-NTN": {
+    "1": "NTN satellite bands are numbered in descending order from n256.",
+    "2": "For Region 2, the downlink is limited to 10700 – 12700 MHz.",
+    "3": "For the US, the downlink is limited to 10700 – 12200 MHz for Mobile VSAT.",
+    "4": "Operating band n200 is a reserved value."
+  },
+  "FR2-NTN": {
+    "1": "This band is applicable in the countries subject to or referring to CEPT ECC Decision(05)01 and ECC Decision (13)01.",
+    "2": "This band is applicable in the countries subject to or referring to FCC 47 CFR part 25.",
+    "3": "This band is applicable for Earth Station operations in the USA subject to FCC 47 CFR part 25. FCC rules currently do not include ESIM operations in this band (47 CFR 25.202).",
+    "4": "For Region 2, the downlink is limited to 10700 – 12700 MHz.",
+    "5": "For the US, the downlink is limited to 10700 – 12200 MHz for Mobile VSAT."
+  }
+}

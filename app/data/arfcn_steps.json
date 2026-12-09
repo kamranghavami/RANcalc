@@ -1,0 +1,1637 @@
+{
+  "n1": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 384000,
+        "step": 20,
+        "last": 396000
+      },
+      "dl": {
+        "first": 422000,
+        "step": 20,
+        "last": 434000
+      }
+    }
+  ],
+  "n2": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 370000,
+        "step": 20,
+        "last": 382000
+      },
+      "dl": {
+        "first": 386000,
+        "step": 20,
+        "last": 398000
+      }
+    }
+  ],
+  "n3": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 342000,
+        "step": 20,
+        "last": 357000
+      },
+      "dl": {
+        "first": 361000,
+        "step": 20,
+        "last": 376000
+      }
+    }
+  ],
+  "n5": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 164800,
+        "step": 20,
+        "last": 169800
+      },
+      "dl": {
+        "first": 173800,
+        "step": 20,
+        "last": 178800
+      }
+    }
+  ],
+  "n7": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 500000,
+        "step": 20,
+        "last": 514000
+      },
+      "dl": {
+        "first": 524000,
+        "step": 20,
+        "last": 538000
+      }
+    }
+  ],
+  "n8": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 176000,
+        "step": 20,
+        "last": 183000
+      },
+      "dl": {
+        "first": 185000,
+        "step": 20,
+        "last": 192000
+      }
+    }
+  ],
+  "n12": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 139800,
+        "step": 20,
+        "last": 143200
+      },
+      "dl": {
+        "first": 145800,
+        "step": 20,
+        "last": 149200
+      }
+    }
+  ],
+  "n13": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 155400,
+        "step": 20,
+        "last": 157400
+      },
+      "dl": {
+        "first": 149200,
+        "step": 20,
+        "last": 151200
+      }
+    }
+  ],
+  "n14": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 157600,
+        "step": 20,
+        "last": 159600
+      },
+      "dl": {
+        "first": 151600,
+        "step": 20,
+        "last": 153600
+      }
+    }
+  ],
+  "n18": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 163000,
+        "step": 20,
+        "last": 166000
+      },
+      "dl": {
+        "first": 172000,
+        "step": 20,
+        "last": 175000
+      }
+    }
+  ],
+  "n20": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 166400,
+        "step": 20,
+        "last": 172400
+      },
+      "dl": {
+        "first": 158200,
+        "step": 20,
+        "last": 164200
+      }
+    }
+  ],
+  "n25": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 370000,
+        "step": 20,
+        "last": 383000
+      },
+      "dl": {
+        "first": 386000,
+        "step": 20,
+        "last": 399000
+      }
+    }
+  ],
+  "n24": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 325300,
+        "step": 20,
+        "last": 332100
+      },
+      "dl": {
+        "first": 305000,
+        "step": 20,
+        "last": 311800
+      }
+    }
+  ],
+  "n26": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 162800,
+        "step": 20,
+        "last": 169800
+      },
+      "dl": {
+        "first": 171800,
+        "step": 20,
+        "last": 178800
+      }
+    }
+  ],
+  "n28": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 140600,
+        "step": 20,
+        "last": 149600
+      },
+      "dl": {
+        "first": 151600,
+        "step": 20,
+        "last": 160600
+      }
+    }
+  ],
+  "n29": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": null,
+      "dl": {
+        "first": 143400,
+        "step": 20,
+        "last": 145600
+      }
+    }
+  ],
+  "n30": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 461000,
+        "step": 20,
+        "last": 463000
+      },
+      "dl": {
+        "first": 470000,
+        "step": 20,
+        "last": 472000
+      }
+    }
+  ],
+  "n31": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 90500,
+        "step": 20,
+        "last": 91500
+      },
+      "dl": {
+        "first": 92500,
+        "step": 20,
+        "last": 93500
+      }
+    }
+  ],
+  "n34": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 402000,
+        "step": 20,
+        "last": 405000
+      },
+      "dl": {
+        "first": 402000,
+        "step": 20,
+        "last": 405000
+      }
+    }
+  ],
+  "n38": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 514000,
+        "step": 20,
+        "last": 524000
+      },
+      "dl": {
+        "first": 514000,
+        "step": 20,
+        "last": 524000
+      }
+    }
+  ],
+  "n39": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 376000,
+        "step": 20,
+        "last": 384000
+      },
+      "dl": {
+        "first": 376000,
+        "step": 20,
+        "last": 384000
+      }
+    }
+  ],
+  "n40": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 460000,
+        "step": 20,
+        "last": 480000
+      },
+      "dl": {
+        "first": 460000,
+        "step": 20,
+        "last": 480000
+      }
+    }
+  ],
+  "n41": [
+    {
+      "delta_f_raster_khz": 15,
+      "ul": {
+        "first": 499200,
+        "step": 3,
+        "last": 537999
+      },
+      "dl": {
+        "first": 499200,
+        "step": 3,
+        "last": 537999
+      }
+    },
+    {
+      "delta_f_raster_khz": 30,
+      "ul": {
+        "first": 499200,
+        "step": 6,
+        "last": 537996
+      },
+      "dl": {
+        "first": 499200,
+        "step": 6,
+        "last": 537996
+      }
+    }
+  ],
+  "n46": [
+    {
+      "delta_f_raster_khz": 15,
+      "ul": {
+        "first": 743334,
+        "step": 1,
+        "last": 795000
+      },
+      "dl": {
+        "first": 743334,
+        "step": 1,
+        "last": 795000
+      }
+    }
+  ],
+  "n48": [
+    {
+      "delta_f_raster_khz": 15,
+      "ul": {
+        "first": 636667,
+        "step": 1,
+        "last": 646666
+      },
+      "dl": {
+        "first": 636667,
+        "step": 1,
+        "last": 646666
+      }
+    },
+    {
+      "delta_f_raster_khz": 30,
+      "ul": {
+        "first": 636668,
+        "step": 2,
+        "last": 646666
+      },
+      "dl": {
+        "first": 636668,
+        "step": 2,
+        "last": 646666
+      }
+    }
+  ],
+  "n50": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 286400,
+        "step": 20,
+        "last": 303400
+      },
+      "dl": {
+        "first": 286400,
+        "step": 20,
+        "last": 303400
+      }
+    }
+  ],
+  "n51": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 285400,
+        "step": 20,
+        "last": 286400
+      },
+      "dl": {
+        "first": 285400,
+        "step": 20,
+        "last": 286400
+      }
+    }
+  ],
+  "n53": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 496700,
+        "step": 20,
+        "last": 499000
+      },
+      "dl": {
+        "first": 496700,
+        "step": 20,
+        "last": 499000
+      }
+    }
+  ],
+  "n54": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 334000,
+        "step": 20,
+        "last": 335000
+      },
+      "dl": {
+        "first": 334000,
+        "step": 20,
+        "last": 335000
+      }
+    }
+  ],
+  "n65": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 384000,
+        "step": 20,
+        "last": 402000
+      },
+      "dl": {
+        "first": 422000,
+        "step": 20,
+        "last": 440000
+      }
+    }
+  ],
+  "n66": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 342000,
+        "step": 20,
+        "last": 356000
+      },
+      "dl": {
+        "first": 422000,
+        "step": 20,
+        "last": 440000
+      }
+    }
+  ],
+  "n67": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": null,
+      "dl": {
+        "first": 147600,
+        "step": 20,
+        "last": 151600
+      }
+    }
+  ],
+  "n68": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 139600,
+        "step": 20,
+        "last": 145600
+      },
+      "dl": {
+        "first": 150600,
+        "step": 20,
+        "last": 156600
+      }
+    }
+  ],
+  "n70": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 339000,
+        "step": 20,
+        "last": 342000
+      },
+      "dl": {
+        "first": 399000,
+        "step": 20,
+        "last": 404000
+      }
+    }
+  ],
+  "n71": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 132600,
+        "step": 20,
+        "last": 139600
+      },
+      "dl": {
+        "first": 123400,
+        "step": 20,
+        "last": 130400
+      }
+    }
+  ],
+  "n72": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 90200,
+        "step": 20,
+        "last": 91200
+      },
+      "dl": {
+        "first": 92200,
+        "step": 20,
+        "last": 93200
+      }
+    }
+  ],
+  "n74": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 285400,
+        "step": 20,
+        "last": 294000
+      },
+      "dl": {
+        "first": 295000,
+        "step": 20,
+        "last": 303600
+      }
+    }
+  ],
+  "n75": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": null,
+      "dl": {
+        "first": 286400,
+        "step": 20,
+        "last": 303400
+      }
+    }
+  ],
+  "n76": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": null,
+      "dl": {
+        "first": 285400,
+        "step": 20,
+        "last": 286400
+      }
+    }
+  ],
+  "n77": [
+    {
+      "delta_f_raster_khz": 15,
+      "ul": {
+        "first": 620000,
+        "step": 1,
+        "last": 680000
+      },
+      "dl": {
+        "first": 620000,
+        "step": 1,
+        "last": 680000
+      }
+    },
+    {
+      "delta_f_raster_khz": 30,
+      "ul": {
+        "first": 620000,
+        "step": 2,
+        "last": 680000
+      },
+      "dl": {
+        "first": 620000,
+        "step": 2,
+        "last": 680000
+      }
+    }
+  ],
+  "n78": [
+    {
+      "delta_f_raster_khz": 15,
+      "ul": {
+        "first": 620000,
+        "step": 1,
+        "last": 653333
+      },
+      "dl": {
+        "first": 620000,
+        "step": 1,
+        "last": 653333
+      }
+    },
+    {
+      "delta_f_raster_khz": 30,
+      "ul": {
+        "first": 620000,
+        "step": 2,
+        "last": 653332
+      },
+      "dl": {
+        "first": 620000,
+        "step": 2,
+        "last": 653332
+      }
+    }
+  ],
+  "n79": [
+    {
+      "delta_f_raster_khz": 15,
+      "ul": {
+        "first": 693334,
+        "step": 1,
+        "last": 733333
+      },
+      "dl": {
+        "first": 693334,
+        "step": 1,
+        "last": 733333
+      }
+    },
+    {
+      "delta_f_raster_khz": 30,
+      "ul": {
+        "first": 693334,
+        "step": 2,
+        "last": 733332
+      },
+      "dl": {
+        "first": 693334,
+        "step": 2,
+        "last": 733332
+      }
+    }
+  ],
+  "n80": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 342000,
+        "step": 20,
+        "last": 357000
+      },
+      "dl": null
+    }
+  ],
+  "n81": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 176000,
+        "step": 20,
+        "last": 183000
+      },
+      "dl": null
+    }
+  ],
+  "n82": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 166400,
+        "step": 20,
+        "last": 172400
+      },
+      "dl": null
+    }
+  ],
+  "n83": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 140600,
+        "step": 20,
+        "last": 149600
+      },
+      "dl": null
+    }
+  ],
+  "n84": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 384000,
+        "step": 20,
+        "last": 396000
+      },
+      "dl": null
+    }
+  ],
+  "n85": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 139600,
+        "step": 20,
+        "last": 143200
+      },
+      "dl": {
+        "first": 145600,
+        "step": 20,
+        "last": 149200
+      }
+    }
+  ],
+  "n86": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 342000,
+        "step": 20,
+        "last": 356000
+      },
+      "dl": null
+    }
+  ],
+  "n87": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 82000,
+        "step": 20,
+        "last": 83000
+      },
+      "dl": {
+        "first": 84000,
+        "step": 20,
+        "last": 85000
+      }
+    }
+  ],
+  "n88": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 82400,
+        "step": 20,
+        "last": 83400
+      },
+      "dl": {
+        "first": 84400,
+        "step": 20,
+        "last": 85400
+      }
+    }
+  ],
+  "n89": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 164800,
+        "step": 20,
+        "last": 169800
+      },
+      "dl": null
+    }
+  ],
+  "n90": [
+    {
+      "delta_f_raster_khz": 15,
+      "ul": {
+        "first": 499200,
+        "step": 3,
+        "last": 537999
+      },
+      "dl": {
+        "first": 499200,
+        "step": 3,
+        "last": 537999
+      }
+    },
+    {
+      "delta_f_raster_khz": 30,
+      "ul": {
+        "first": 499200,
+        "step": 6,
+        "last": 537996
+      },
+      "dl": {
+        "first": 499200,
+        "step": 6,
+        "last": 537996
+      }
+    },
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 499200,
+        "step": 20,
+        "last": 538000
+      },
+      "dl": {
+        "first": 499200,
+        "step": 20,
+        "last": 538000
+      }
+    }
+  ],
+  "n91": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 166400,
+        "step": 20,
+        "last": 172400
+      },
+      "dl": {
+        "first": 285400,
+        "step": 20,
+        "last": 286400
+      }
+    }
+  ],
+  "n92": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 166400,
+        "step": 20,
+        "last": 172400
+      },
+      "dl": {
+        "first": 286400,
+        "step": 20,
+        "last": 303400
+      }
+    }
+  ],
+  "n93": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 176000,
+        "step": 20,
+        "last": 183000
+      },
+      "dl": {
+        "first": 285400,
+        "step": 20,
+        "last": 286400
+      }
+    }
+  ],
+  "n94": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 176000,
+        "step": 20,
+        "last": 183000
+      },
+      "dl": {
+        "first": 286400,
+        "step": 20,
+        "last": 303400
+      }
+    }
+  ],
+  "n95": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 402000,
+        "step": 20,
+        "last": 405000
+      },
+      "dl": null
+    }
+  ],
+  "n96": [
+    {
+      "delta_f_raster_khz": 15,
+      "ul": {
+        "first": 795000,
+        "step": 1,
+        "last": 875000
+      },
+      "dl": {
+        "first": 795000,
+        "step": 1,
+        "last": 875000
+      }
+    }
+  ],
+  "n97": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 460000,
+        "step": 20,
+        "last": 480000
+      },
+      "dl": null
+    }
+  ],
+  "n98": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 376000,
+        "step": 20,
+        "last": 384000
+      },
+      "dl": null
+    }
+  ],
+  "n99": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 325300,
+        "step": 20,
+        "last": 332100
+      },
+      "dl": null
+    }
+  ],
+  "n100": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 174880,
+        "step": 20,
+        "last": 176000
+      },
+      "dl": {
+        "first": 183880,
+        "step": 20,
+        "last": 185000
+      }
+    }
+  ],
+  "n101": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 380000,
+        "step": 20,
+        "last": 382000
+      },
+      "dl": {
+        "first": 380000,
+        "step": 20,
+        "last": 382000
+      }
+    }
+  ],
+  "n102": [
+    {
+      "delta_f_raster_khz": 15,
+      "ul": {
+        "first": 795000,
+        "step": 1,
+        "last": 828333
+      },
+      "dl": {
+        "first": 795000,
+        "step": 1,
+        "last": 828333
+      }
+    }
+  ],
+  "n104": [
+    {
+      "delta_f_raster_khz": 15,
+      "ul": {
+        "first": 828334,
+        "step": 1,
+        "last": 875000
+      },
+      "dl": {
+        "first": 828334,
+        "step": 1,
+        "last": 875000
+      }
+    },
+    {
+      "delta_f_raster_khz": 30,
+      "ul": {
+        "first": 828334,
+        "step": 2,
+        "last": 875000
+      },
+      "dl": {
+        "first": 828334,
+        "step": 2,
+        "last": 875000
+      }
+    }
+  ],
+  "n105": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 132600,
+        "step": 20,
+        "last": 140600
+      },
+      "dl": {
+        "first": 122400,
+        "step": 20,
+        "last": 130400
+      }
+    }
+  ],
+  "n106": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 179200,
+        "step": 20,
+        "last": 180200
+      },
+      "dl": {
+        "first": 187000,
+        "step": 20,
+        "last": 188000
+      }
+    }
+  ],
+  "n109": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 140600,
+        "step": 20,
+        "last": 146600
+      },
+      "dl": {
+        "first": 286400,
+        "step": 20,
+        "last": 303400
+      }
+    }
+  ],
+  "n110": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 278000,
+        "step": 20,
+        "last": 279000
+      },
+      "dl": {
+        "first": 286400,
+        "step": 20,
+        "last": 287000
+      }
+    }
+  ],
+  "n257": [
+    {
+      "delta_f_raster_khz": 60,
+      "ul": {
+        "first": 2054166,
+        "step": 1,
+        "last": 2104165
+      },
+      "dl": {
+        "first": 2054166,
+        "step": 1,
+        "last": 2104165
+      }
+    },
+    {
+      "delta_f_raster_khz": 120,
+      "ul": {
+        "first": 2054167,
+        "step": 2,
+        "last": 2104165
+      },
+      "dl": {
+        "first": 2054167,
+        "step": 2,
+        "last": 2104165
+      }
+    }
+  ],
+  "n258": [
+    {
+      "delta_f_raster_khz": 60,
+      "ul": {
+        "first": 2016667,
+        "step": 1,
+        "last": 2070832
+      },
+      "dl": {
+        "first": 2016667,
+        "step": 1,
+        "last": 2070832
+      }
+    },
+    {
+      "delta_f_raster_khz": 120,
+      "ul": {
+        "first": 2016667,
+        "step": 2,
+        "last": 2070831
+      },
+      "dl": {
+        "first": 2016667,
+        "step": 2,
+        "last": 2070831
+      }
+    }
+  ],
+  "n259": [
+    {
+      "delta_f_raster_khz": 60,
+      "ul": {
+        "first": 2270833,
+        "step": 1,
+        "last": 2337499
+      },
+      "dl": {
+        "first": 2270833,
+        "step": 1,
+        "last": 2337499
+      }
+    },
+    {
+      "delta_f_raster_khz": 120,
+      "ul": {
+        "first": 2270833,
+        "step": 2,
+        "last": 2337499
+      },
+      "dl": {
+        "first": 2270833,
+        "step": 2,
+        "last": 2337499
+      }
+    }
+  ],
+  "n260": [
+    {
+      "delta_f_raster_khz": 60,
+      "ul": {
+        "first": 2229166,
+        "step": 1,
+        "last": 2279165
+      },
+      "dl": {
+        "first": 2229166,
+        "step": 1,
+        "last": 2279165
+      }
+    },
+    {
+      "delta_f_raster_khz": 120,
+      "ul": {
+        "first": 2229167,
+        "step": 2,
+        "last": 2279165
+      },
+      "dl": {
+        "first": 2229167,
+        "step": 2,
+        "last": 2279165
+      }
+    }
+  ],
+  "n261": [
+    {
+      "delta_f_raster_khz": 60,
+      "ul": {
+        "first": 2070833,
+        "step": 1,
+        "last": 2084999
+      },
+      "dl": {
+        "first": 2070833,
+        "step": 1,
+        "last": 2084999
+      }
+    },
+    {
+      "delta_f_raster_khz": 120,
+      "ul": {
+        "first": 2070833,
+        "step": 2,
+        "last": 2084999
+      },
+      "dl": {
+        "first": 2070833,
+        "step": 2,
+        "last": 2084999
+      }
+    }
+  ],
+  "n262": [
+    {
+      "delta_f_raster_khz": 60,
+      "ul": {
+        "first": 2399166,
+        "step": 1,
+        "last": 2415832
+      },
+      "dl": {
+        "first": 2399166,
+        "step": 1,
+        "last": 2415832
+      }
+    },
+    {
+      "delta_f_raster_khz": 120,
+      "ul": {
+        "first": 2399167,
+        "step": 2,
+        "last": 2415831
+      },
+      "dl": {
+        "first": 2399167,
+        "step": 2,
+        "last": 2415831
+      }
+    }
+  ],
+  "n256": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 396000,
+        "step": 20,
+        "last": 402000
+      },
+      "dl": {
+        "first": 434000,
+        "step": 20,
+        "last": 440000
+      }
+    },
+    {
+      "delta_f_raster_khz": 10,
+      "ul": {
+        "first": 396000,
+        "step": 2,
+        "last": 402000
+      },
+      "dl": {
+        "first": 434000,
+        "step": 2,
+        "last": 440000
+      },
+      "enhanced": true
+    }
+  ],
+  "n255": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 325300,
+        "step": 20,
+        "last": 332100
+      },
+      "dl": {
+        "first": 305000,
+        "step": 20,
+        "last": 311800
+      }
+    },
+    {
+      "delta_f_raster_khz": 10,
+      "ul": {
+        "first": 325300,
+        "step": 2,
+        "last": 332100
+      },
+      "dl": {
+        "first": 305000,
+        "step": 2,
+        "last": 311800
+      },
+      "enhanced": true
+    }
+  ],
+  "n254": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 322000,
+        "step": 20,
+        "last": 325300
+      },
+      "dl": {
+        "first": 496700,
+        "step": 20,
+        "last": 500000
+      }
+    },
+    {
+      "delta_f_raster_khz": 10,
+      "ul": {
+        "first": 322000,
+        "step": 2,
+        "last": 325300
+      },
+      "dl": {
+        "first": 496700,
+        "step": 2,
+        "last": 500000
+      },
+      "enhanced": true
+    }
+  ],
+  "n253": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 333600,
+        "step": 20,
+        "last": 335000
+      },
+      "dl": {
+        "first": 303600,
+        "step": 20,
+        "last": 305000
+      }
+    },
+    {
+      "delta_f_raster_khz": 10,
+      "ul": {
+        "first": 333600,
+        "step": 2,
+        "last": 335000
+      },
+      "dl": {
+        "first": 303600,
+        "step": 2,
+        "last": 305000
+      },
+      "enhanced": true
+    }
+  ],
+  "n252": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 400000,
+        "step": 20,
+        "last": 404000
+      },
+      "dl": {
+        "first": 436000,
+        "step": 20,
+        "last": 440000
+      }
+    },
+    {
+      "delta_f_raster_khz": 10,
+      "ul": {
+        "first": 400000,
+        "step": 2,
+        "last": 404000
+      },
+      "dl": {
+        "first": 436000,
+        "step": 2,
+        "last": 440000
+      },
+      "enhanced": true
+    }
+  ],
+  "n251": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 325300,
+        "step": 20,
+        "last": 332100
+      },
+      "dl": {
+        "first": 303600,
+        "step": 20,
+        "last": 311800
+      }
+    },
+    {
+      "delta_f_raster_khz": 10,
+      "ul": {
+        "first": 325300,
+        "step": 2,
+        "last": 332100
+      },
+      "dl": {
+        "first": 303600,
+        "step": 2,
+        "last": 311800
+      },
+      "enhanced": true
+    }
+  ],
+  "n250": [
+    {
+      "delta_f_raster_khz": 100,
+      "ul": {
+        "first": 333600,
+        "step": 20,
+        "last": 335000
+      },
+      "dl": {
+        "first": 303600,
+        "step": 20,
+        "last": 311800
+      }
+    },
+    {
+      "delta_f_raster_khz": 10,
+      "ul": {
+        "first": 333600,
+        "step": 2,
+        "last": 335000
+      },
+      "dl": {
+        "first": 303600,
+        "step": 2,
+        "last": 311800
+      },
+      "enhanced": true
+    }
+  ],
+  "n248": [
+    {
+      "delta_f_raster_khz": 15,
+      "ul": {
+        "first": 1333334,
+        "step": 1,
+        "last": 1366666
+      },
+      "dl": {
+        "first": 1113334,
+        "step": 1,
+        "last": 1250000
+      }
+    },
+    {
+      "delta_f_raster_khz": 30,
+      "ul": {
+        "first": 1333334,
+        "step": 2,
+        "last": 1366666
+      },
+      "dl": {
+        "first": 1113334,
+        "step": 2,
+        "last": 1250000
+      }
+    }
+  ],
+  "n247": [
+    {
+      "delta_f_raster_khz": 15,
+      "ul": {
+        "first": 1316667,
+        "step": 1,
+        "last": 1333333
+      },
+      "dl": {
+        "first": 1113334,
+        "step": 1,
+        "last": 1250000
+      }
+    },
+    {
+      "delta_f_raster_khz": 30,
+      "ul": {
+        "first": 1316668,
+        "step": 2,
+        "last": 1333332
+      },
+      "dl": {
+        "first": 1113334,
+        "step": 2,
+        "last": 1250000
+      }
+    }
+  ],
+  "n512": [
+    {
+      "delta_f_raster_khz": 60,
+      "ul": {
+        "first": 2070833,
+        "step": 1,
+        "last": 2112499
+      },
+      "dl": {
+        "first": 1553336,
+        "step": 4,
+        "last": 1746664
+      }
+    },
+    {
+      "delta_f_raster_khz": 120,
+      "ul": {
+        "first": 2070833,
+        "step": 2,
+        "last": 2112499
+      },
+      "dl": {
+        "first": 1553336,
+        "step": 8,
+        "last": 1746664
+      }
+    }
+  ],
+  "n511": [
+    {
+      "delta_f_raster_khz": 60,
+      "ul": {
+        "first": 2084999,
+        "step": 1,
+        "last": 2112499
+      },
+      "dl": {
+        "first": 1553336,
+        "step": 4,
+        "last": 1746664
+      }
+    },
+    {
+      "delta_f_raster_khz": 120,
+      "ul": {
+        "first": 2084999,
+        "step": 2,
+        "last": 2112499
+      },
+      "dl": {
+        "first": 1553336,
+        "step": 8,
+        "last": 1746664
+      }
+    }
+  ],
+  "n510": [
+    {
+      "delta_f_raster_khz": 60,
+      "ul": {
+        "first": 2070833,
+        "step": 1,
+        "last": 2084999
+      },
+      "dl": {
+        "first": 1553336,
+        "step": 4,
+        "last": 1746664
+      }
+    },
+    {
+      "delta_f_raster_khz": 120,
+      "ul": {
+        "first": 2070833,
+        "step": 2,
+        "last": 2084999
+      },
+      "dl": {
+        "first": 1553336,
+        "step": 8,
+        "last": 1746664
+      }
+    }
+  ],
+  "n509": [
+    {
+      "delta_f_raster_khz": 120,
+      "ul": {
+        "first": 1333336,
+        "step": 8,
+        "last": 1366664
+      },
+      "dl": {
+        "first": 1113336,
+        "step": 8,
+        "last": 1250000
+      }
+    }
+  ],
+  "n508": [
+    {
+      "delta_f_raster_khz": 120,
+      "ul": {
+        "first": 1316672,
+        "step": 8,
+        "last": 1333328
+      },
+      "dl": {
+        "first": 1113336,
+        "step": 8,
+        "last": 1250000
+      }
+    }
+  ]
+}

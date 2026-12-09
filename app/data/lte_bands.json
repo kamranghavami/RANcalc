@@ -1,0 +1,659 @@
+[
+  {
+    "band": "1",
+    "ul_low_mhz": 1920.0,
+    "ul_high_mhz": 1980.0,
+    "dl_low_mhz": 2110.0,
+    "dl_high_mhz": 2170.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "2",
+    "ul_low_mhz": 1850.0,
+    "ul_high_mhz": 1910.0,
+    "dl_low_mhz": 1930.0,
+    "dl_high_mhz": 1990.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "3",
+    "ul_low_mhz": 1710.0,
+    "ul_high_mhz": 1785.0,
+    "dl_low_mhz": 1805.0,
+    "dl_high_mhz": 1880.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "4",
+    "ul_low_mhz": 1710.0,
+    "ul_high_mhz": 1755.0,
+    "dl_low_mhz": 2110.0,
+    "dl_high_mhz": 2155.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "5",
+    "ul_low_mhz": 824.0,
+    "ul_high_mhz": 849.0,
+    "dl_low_mhz": 869.0,
+    "dl_high_mhz": 894.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "6",
+    "ul_low_mhz": 830.0,
+    "ul_high_mhz": 840.0,
+    "dl_low_mhz": 875.0,
+    "dl_high_mhz": 885.0,
+    "duplex": "FDD",
+    "notes": "Note 1"
+  },
+  {
+    "band": "7",
+    "ul_low_mhz": 2500.0,
+    "ul_high_mhz": 2570.0,
+    "dl_low_mhz": 2620.0,
+    "dl_high_mhz": 2690.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "8",
+    "ul_low_mhz": 880.0,
+    "ul_high_mhz": 915.0,
+    "dl_low_mhz": 925.0,
+    "dl_high_mhz": 960.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "9",
+    "ul_low_mhz": 1749.9,
+    "ul_high_mhz": 1784.9,
+    "dl_low_mhz": 1844.9,
+    "dl_high_mhz": 1879.9,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "10",
+    "ul_low_mhz": 1710.0,
+    "ul_high_mhz": 1770.0,
+    "dl_low_mhz": 2110.0,
+    "dl_high_mhz": 2170.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "11",
+    "ul_low_mhz": 1427.9,
+    "ul_high_mhz": 1447.9,
+    "dl_low_mhz": 1475.9,
+    "dl_high_mhz": 1495.9,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "12",
+    "ul_low_mhz": 699.0,
+    "ul_high_mhz": 716.0,
+    "dl_low_mhz": 729.0,
+    "dl_high_mhz": 746.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "13",
+    "ul_low_mhz": 777.0,
+    "ul_high_mhz": 787.0,
+    "dl_low_mhz": 746.0,
+    "dl_high_mhz": 756.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "14",
+    "ul_low_mhz": 788.0,
+    "ul_high_mhz": 798.0,
+    "dl_low_mhz": 758.0,
+    "dl_high_mhz": 768.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "17",
+    "ul_low_mhz": 704.0,
+    "ul_high_mhz": 716.0,
+    "dl_low_mhz": 734.0,
+    "dl_high_mhz": 746.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "18",
+    "ul_low_mhz": 815.0,
+    "ul_high_mhz": 830.0,
+    "dl_low_mhz": 860.0,
+    "dl_high_mhz": 875.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "19",
+    "ul_low_mhz": 830.0,
+    "ul_high_mhz": 845.0,
+    "dl_low_mhz": 875.0,
+    "dl_high_mhz": 890.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "20",
+    "ul_low_mhz": 832.0,
+    "ul_high_mhz": 862.0,
+    "dl_low_mhz": 791.0,
+    "dl_high_mhz": 821.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "21",
+    "ul_low_mhz": 1447.9,
+    "ul_high_mhz": 1462.9,
+    "dl_low_mhz": 1495.9,
+    "dl_high_mhz": 1510.9,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "22",
+    "ul_low_mhz": 3410.0,
+    "ul_high_mhz": 3490.0,
+    "dl_low_mhz": 3510.0,
+    "dl_high_mhz": 3590.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "23",
+    "ul_low_mhz": 2000.0,
+    "ul_high_mhz": 2020.0,
+    "dl_low_mhz": 2180.0,
+    "dl_high_mhz": 2200.0,
+    "duplex": "FDD",
+    "notes": "Note 1"
+  },
+  {
+    "band": "24",
+    "ul_low_mhz": 1626.5,
+    "ul_high_mhz": 1660.5,
+    "dl_low_mhz": 1525.0,
+    "dl_high_mhz": 1559.0,
+    "duplex": "FDD",
+    "notes": "Note 9"
+  },
+  {
+    "band": "25",
+    "ul_low_mhz": 1850.0,
+    "ul_high_mhz": 1915.0,
+    "dl_low_mhz": 1930.0,
+    "dl_high_mhz": 1995.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "26",
+    "ul_low_mhz": 814.0,
+    "ul_high_mhz": 849.0,
+    "dl_low_mhz": 859.0,
+    "dl_high_mhz": 894.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "27",
+    "ul_low_mhz": 807.0,
+    "ul_high_mhz": 824.0,
+    "dl_low_mhz": 852.0,
+    "dl_high_mhz": 869.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "28",
+    "ul_low_mhz": 703.0,
+    "ul_high_mhz": 748.0,
+    "dl_low_mhz": 758.0,
+    "dl_high_mhz": 803.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "29",
+    "ul_low_mhz": null,
+    "ul_high_mhz": null,
+    "dl_low_mhz": 717.0,
+    "dl_high_mhz": 728.0,
+    "duplex": "FDD",
+    "notes": "Note 2"
+  },
+  {
+    "band": "30",
+    "ul_low_mhz": 2305.0,
+    "ul_high_mhz": 2315.0,
+    "dl_low_mhz": 2350.0,
+    "dl_high_mhz": 2360.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "31",
+    "ul_low_mhz": 452.5,
+    "ul_high_mhz": 457.5,
+    "dl_low_mhz": 462.5,
+    "dl_high_mhz": 467.5,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "32",
+    "ul_low_mhz": null,
+    "ul_high_mhz": null,
+    "dl_low_mhz": 1452.0,
+    "dl_high_mhz": 1496.0,
+    "duplex": "FDD",
+    "notes": "Note 2"
+  },
+  {
+    "band": "33",
+    "ul_low_mhz": 1900.0,
+    "ul_high_mhz": 1920.0,
+    "dl_low_mhz": 1900.0,
+    "dl_high_mhz": 1920.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "34",
+    "ul_low_mhz": 2010.0,
+    "ul_high_mhz": 2025.0,
+    "dl_low_mhz": 2010.0,
+    "dl_high_mhz": 2025.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "35",
+    "ul_low_mhz": 1850.0,
+    "ul_high_mhz": 1910.0,
+    "dl_low_mhz": 1850.0,
+    "dl_high_mhz": 1910.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "36",
+    "ul_low_mhz": 1930.0,
+    "ul_high_mhz": 1990.0,
+    "dl_low_mhz": 1930.0,
+    "dl_high_mhz": 1990.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "37",
+    "ul_low_mhz": 1910.0,
+    "ul_high_mhz": 1930.0,
+    "dl_low_mhz": 1910.0,
+    "dl_high_mhz": 1930.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "38",
+    "ul_low_mhz": 2570.0,
+    "ul_high_mhz": 2620.0,
+    "dl_low_mhz": 2570.0,
+    "dl_high_mhz": 2620.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "39",
+    "ul_low_mhz": 1880.0,
+    "ul_high_mhz": 1920.0,
+    "dl_low_mhz": 1880.0,
+    "dl_high_mhz": 1920.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "40",
+    "ul_low_mhz": 2300.0,
+    "ul_high_mhz": 2400.0,
+    "dl_low_mhz": 2300.0,
+    "dl_high_mhz": 2400.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "41",
+    "ul_low_mhz": 2496.0,
+    "ul_high_mhz": 2690.0,
+    "dl_low_mhz": 2496.0,
+    "dl_high_mhz": 2690.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "42",
+    "ul_low_mhz": 3400.0,
+    "ul_high_mhz": 3600.0,
+    "dl_low_mhz": 3400.0,
+    "dl_high_mhz": 3600.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "43",
+    "ul_low_mhz": 3600.0,
+    "ul_high_mhz": 3800.0,
+    "dl_low_mhz": 3600.0,
+    "dl_high_mhz": 3800.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "44",
+    "ul_low_mhz": 703.0,
+    "ul_high_mhz": 803.0,
+    "dl_low_mhz": 703.0,
+    "dl_high_mhz": 803.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "45",
+    "ul_low_mhz": 1447.0,
+    "ul_high_mhz": 1467.0,
+    "dl_low_mhz": 1447.0,
+    "dl_high_mhz": 1467.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "46",
+    "ul_low_mhz": 5150.0,
+    "ul_high_mhz": 5925.0,
+    "dl_low_mhz": 5150.0,
+    "dl_high_mhz": 5925.0,
+    "duplex": "TDD",
+    "notes": "Note 3, Note 4"
+  },
+  {
+    "band": "48",
+    "ul_low_mhz": 3550.0,
+    "ul_high_mhz": 3700.0,
+    "dl_low_mhz": 3550.0,
+    "dl_high_mhz": 3700.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "49",
+    "ul_low_mhz": 3550.0,
+    "ul_high_mhz": 3700.0,
+    "dl_low_mhz": 3550.0,
+    "dl_high_mhz": 3700.0,
+    "duplex": "TDD",
+    "notes": "Note 8"
+  },
+  {
+    "band": "50",
+    "ul_low_mhz": 1432.0,
+    "ul_high_mhz": 1517.0,
+    "dl_low_mhz": 1432.0,
+    "dl_high_mhz": 1517.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "51",
+    "ul_low_mhz": 1427.0,
+    "ul_high_mhz": 1432.0,
+    "dl_low_mhz": 1427.0,
+    "dl_high_mhz": 1432.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "52",
+    "ul_low_mhz": 3300.0,
+    "ul_high_mhz": 3400.0,
+    "dl_low_mhz": 3300.0,
+    "dl_high_mhz": 3400.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "53",
+    "ul_low_mhz": 2483.5,
+    "ul_high_mhz": 2495.0,
+    "dl_low_mhz": 2483.5,
+    "dl_high_mhz": 2495.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "54",
+    "ul_low_mhz": 1670.0,
+    "ul_high_mhz": 1675.0,
+    "dl_low_mhz": 1670.0,
+    "dl_high_mhz": 1675.0,
+    "duplex": "TDD",
+    "notes": ""
+  },
+  {
+    "band": "65",
+    "ul_low_mhz": 1920.0,
+    "ul_high_mhz": 2010.0,
+    "dl_low_mhz": 2110.0,
+    "dl_high_mhz": 2200.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "66",
+    "ul_low_mhz": 1710.0,
+    "ul_high_mhz": 1780.0,
+    "dl_low_mhz": 2110.0,
+    "dl_high_mhz": 2200.0,
+    "duplex": "FDD",
+    "notes": "Note 5"
+  },
+  {
+    "band": "67",
+    "ul_low_mhz": null,
+    "ul_high_mhz": null,
+    "dl_low_mhz": 738.0,
+    "dl_high_mhz": 758.0,
+    "duplex": "FDD",
+    "notes": "Note 2"
+  },
+  {
+    "band": "68",
+    "ul_low_mhz": 698.0,
+    "ul_high_mhz": 728.0,
+    "dl_low_mhz": 753.0,
+    "dl_high_mhz": 783.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "69",
+    "ul_low_mhz": null,
+    "ul_high_mhz": null,
+    "dl_low_mhz": 2570.0,
+    "dl_high_mhz": 2620.0,
+    "duplex": "FDD",
+    "notes": "Note 2"
+  },
+  {
+    "band": "70",
+    "ul_low_mhz": 1695.0,
+    "ul_high_mhz": 1710.0,
+    "dl_low_mhz": 1995.0,
+    "dl_high_mhz": 2020.0,
+    "duplex": "FDD",
+    "notes": "Note 6"
+  },
+  {
+    "band": "71",
+    "ul_low_mhz": 663.0,
+    "ul_high_mhz": 698.0,
+    "dl_low_mhz": 617.0,
+    "dl_high_mhz": 652.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "72",
+    "ul_low_mhz": 451.0,
+    "ul_high_mhz": 456.0,
+    "dl_low_mhz": 461.0,
+    "dl_high_mhz": 466.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "73",
+    "ul_low_mhz": 450.0,
+    "ul_high_mhz": 455.0,
+    "dl_low_mhz": 460.0,
+    "dl_high_mhz": 465.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "74",
+    "ul_low_mhz": 1427.0,
+    "ul_high_mhz": 1470.0,
+    "dl_low_mhz": 1475.0,
+    "dl_high_mhz": 1518.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "75",
+    "ul_low_mhz": null,
+    "ul_high_mhz": null,
+    "dl_low_mhz": 1432.0,
+    "dl_high_mhz": 1517.0,
+    "duplex": "FDD",
+    "notes": "Note 2"
+  },
+  {
+    "band": "76",
+    "ul_low_mhz": null,
+    "ul_high_mhz": null,
+    "dl_low_mhz": 1427.0,
+    "dl_high_mhz": 1432.0,
+    "duplex": "FDD",
+    "notes": "Note 2"
+  },
+  {
+    "band": "85",
+    "ul_low_mhz": 698.0,
+    "ul_high_mhz": 716.0,
+    "dl_low_mhz": 728.0,
+    "dl_high_mhz": 746.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "87",
+    "ul_low_mhz": 410.0,
+    "ul_high_mhz": 415.0,
+    "dl_low_mhz": 420.0,
+    "dl_high_mhz": 425.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "88",
+    "ul_low_mhz": 412.0,
+    "ul_high_mhz": 417.0,
+    "dl_low_mhz": 422.0,
+    "dl_high_mhz": 427.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "103",
+    "ul_low_mhz": 787.0,
+    "ul_high_mhz": 788.0,
+    "dl_low_mhz": 757.0,
+    "dl_high_mhz": 758.0,
+    "duplex": "FDD",
+    "notes": "Note 10"
+  },
+  {
+    "band": "106",
+    "ul_low_mhz": 896.0,
+    "ul_high_mhz": 901.0,
+    "dl_low_mhz": 935.0,
+    "dl_high_mhz": 940.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "107",
+    "ul_low_mhz": null,
+    "ul_high_mhz": null,
+    "dl_low_mhz": 612.0,
+    "dl_high_mhz": 652.0,
+    "duplex": "SDO",
+    "notes": "Note 11"
+  },
+  {
+    "band": "108",
+    "ul_low_mhz": null,
+    "ul_high_mhz": null,
+    "dl_low_mhz": 470.0,
+    "dl_high_mhz": 698.0,
+    "duplex": "SDO",
+    "notes": "Note 11"
+  },
+  {
+    "band": "111",
+    "ul_low_mhz": 1800.0,
+    "ul_high_mhz": 1810.0,
+    "dl_low_mhz": 1820.0,
+    "dl_high_mhz": 1830.0,
+    "duplex": "FDD",
+    "notes": ""
+  },
+  {
+    "band": "112",
+    "ul_low_mhz": null,
+    "ul_high_mhz": null,
+    "dl_low_mhz": 470.0,
+    "dl_high_mhz": 608.0,
+    "duplex": "SDO",
+    "notes": "Note 11"
+  },
+  {
+    "band": "113",
+    "ul_low_mhz": null,
+    "ul_high_mhz": null,
+    "dl_low_mhz": 606.0,
+    "dl_high_mhz": 698.0,
+    "duplex": "SDO",
+    "notes": "Note 11"
+  }
+]

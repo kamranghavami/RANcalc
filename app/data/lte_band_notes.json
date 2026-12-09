@@ -1,0 +1,13 @@
+{
+  "1": "Band 6, 23 are not applicable.",
+  "2": "Restricted to E-UTRA operation when carrier aggregation is configured. The downlink operating band is paired with the uplink operating band (external) of the carrier aggregation configuration that is supporting the configured Pcell.",
+  "3": "This band is an unlicensed band restricted to licensed-assisted operation using Frame Structure Type 3.",
+  "4": "Band 46 is divided into four sub-bands as in Table 5.5-1A.",
+  "5": "The range 2180 – 2200 MHz of the DL operating band is restricted to E-UTRA operation when carrier aggregation is configured.",
+  "6": "The range 2010-2020 MHz of the DL operating band is restricted to E-UTRA operation when carrier aggregation is configured and TX-RX separation is 300 MHz.  The range 2005-2020 MHz of the DL operating band is restricted to E-UTRA operation when carrier aggregation is configured and TX-RX separation is 295 MHz.",
+  "7": "Void",
+  "8": "This band is restricted to licensed-assisted operation using Frame Structure Type 3.",
+  "9": "DL operation is restricted to 1526-1536 MHz frequency range. UL operation is restricted to 1627.5 – 1637.5 MHz and 1646.5 – 1656.5 MHz per FCC Order DA 20-48.",
+  "10": "This band is restricted to NB-IoT standalone operation.",
+  "11": "This band is restricted to LTE based 5G terrestrial broadcast operation."
+}

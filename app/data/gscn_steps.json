@@ -1,0 +1,991 @@
+{
+  "n1": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 5279,
+      "step": 1,
+      "last": 5419
+    }
+  ],
+  "n2": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 4829,
+      "step": 1,
+      "last": 4969
+    }
+  ],
+  "n3": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 4517,
+      "step": 1,
+      "last": 4693
+    }
+  ],
+  "n5": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 2177,
+      "step": 1,
+      "last": 2230
+    },
+    {
+      "scs": "30 kHz",
+      "pattern": "Case B",
+      "first": 2183,
+      "step": 1,
+      "last": 2224
+    },
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "bandwidth_mhz": 3,
+      "first": 30987,
+      "step": 1,
+      "last": 31100
+    }
+  ],
+  "n7": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 6554,
+      "step": 1,
+      "last": 6718
+    }
+  ],
+  "n8": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 2318,
+      "step": 1,
+      "last": 2395
+    }
+  ],
+  "n12": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 1828,
+      "step": 1,
+      "last": 1858
+    },
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "bandwidth_mhz": 3,
+      "first": 30288,
+      "step": 1,
+      "last": 30359
+    }
+  ],
+  "n13": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 1871,
+      "step": 1,
+      "last": 1885
+    }
+  ],
+  "n14": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 1901,
+      "step": 1,
+      "last": 1915
+    }
+  ],
+  "n18": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 2156,
+      "step": 1,
+      "last": 2182
+    }
+  ],
+  "n20": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 1982,
+      "step": 1,
+      "last": 2047
+    }
+  ],
+  "n24": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 3818,
+      "step": 1,
+      "last": 3892
+    },
+    {
+      "scs": "30 kHz",
+      "pattern": "Case B",
+      "first": 3824,
+      "step": 1,
+      "last": 3886
+    }
+  ],
+  "n25": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 4829,
+      "step": 1,
+      "last": 4981
+    }
+  ],
+  "n26": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 2153,
+      "step": 1,
+      "last": 2230
+    },
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "bandwidth_mhz": 3,
+      "first": 30937,
+      "step": 1,
+      "last": 31100
+    }
+  ],
+  "n28": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 1901,
+      "step": 1,
+      "last": 2002
+    },
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "bandwidth_mhz": 3,
+      "first": 30432,
+      "step": 1,
+      "last": 30644
+    }
+  ],
+  "n29": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 1798,
+      "step": 1,
+      "last": 1813
+    }
+  ],
+  "n30": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 5879,
+      "step": 1,
+      "last": 5893
+    }
+  ],
+  "n31": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 1161,
+      "step": 1,
+      "last": 1162
+    },
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "bandwidth_mhz": 3,
+      "first": 28955,
+      "step": 1,
+      "last": 28967
+    }
+  ],
+  "n34": [
+    {
+      "scs": "30 kHz",
+      "pattern": "Case C",
+      "first": 5036,
+      "step": 1,
+      "last": 5050
+    }
+  ],
+  "n38": [
+    {
+      "scs": "30 kHz",
+      "pattern": "Case C",
+      "first": 6437,
+      "step": 1,
+      "last": 6538
+    }
+  ],
+  "n39": [
+    {
+      "scs": "30 kHz",
+      "pattern": "Case C",
+      "first": 4712,
+      "step": 1,
+      "last": 4789
+    }
+  ],
+  "n40": [
+    {
+      "scs": "30 kHz",
+      "pattern": "Case C",
+      "first": 5762,
+      "step": 1,
+      "last": 5989
+    }
+  ],
+  "n41": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 6246,
+      "step": 3,
+      "last": 6717
+    },
+    {
+      "scs": "30 kHz",
+      "pattern": "Case C",
+      "first": 6252,
+      "step": 3,
+      "last": 6714
+    }
+  ],
+  "n46": [
+    {
+      "scs": "30 kHz",
+      "pattern": "Case C",
+      "first": 8993,
+      "step": 1,
+      "last": 9530
+    }
+  ],
+  "n48": [
+    {
+      "scs": "30 kHz",
+      "pattern": "Case C",
+      "first": 7884,
+      "step": 1,
+      "last": 7982
+    }
+  ],
+  "n50": [
+    {
+      "scs": "30 kHz",
+      "pattern": "Case C",
+      "first": 3590,
+      "step": 1,
+      "last": 3781
+    }
+  ],
+  "n51": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 3572,
+      "step": 1,
+      "last": 3574
+    }
+  ],
+  "n53": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 6215,
+      "step": 1,
+      "last": 6232
+    },
+    {
+      "scs": "30 kHz",
+      "pattern": "Case C",
+      "first": 6221,
+      "step": 1,
+      "last": 6226
+    }
+  ],
+  "n54": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 4181,
+      "step": 1,
+      "last": 4182
+    }
+  ],
+  "n65": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 5279,
+      "step": 1,
+      "last": 5494
+    }
+  ],
+  "n66": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 5279,
+      "step": 1,
+      "last": 5494
+    },
+    {
+      "scs": "30 kHz",
+      "pattern": "Case B",
+      "first": 5285,
+      "step": 1,
+      "last": 5488
+    }
+  ],
+  "n67": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 1850,
+      "step": 1,
+      "last": 1888
+    }
+  ],
+  "n68": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 1888,
+      "step": 1,
+      "last": 1951
+    }
+  ],
+  "n70": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 4993,
+      "step": 1,
+      "last": 5044
+    }
+  ],
+  "n71": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 1547,
+      "step": 1,
+      "last": 1624
+    }
+  ],
+  "n72": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 1157,
+      "step": 1,
+      "last": 1159
+    },
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "bandwidth_mhz": 3,
+      "first": 28947,
+      "step": 1,
+      "last": 28959
+    }
+  ],
+  "n74": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 3692,
+      "step": 1,
+      "last": 3790
+    }
+  ],
+  "n75": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 3584,
+      "step": 1,
+      "last": 3787
+    }
+  ],
+  "n76": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 3572,
+      "step": 1,
+      "last": 3574
+    }
+  ],
+  "n77": [
+    {
+      "scs": "30 kHz",
+      "pattern": "Case C",
+      "first": 7711,
+      "step": 1,
+      "last": 8329
+    }
+  ],
+  "n78": [
+    {
+      "scs": "30 kHz",
+      "pattern": "Case C",
+      "first": 7711,
+      "step": 1,
+      "last": 8051
+    }
+  ],
+  "n85": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 1826,
+      "step": 1,
+      "last": 1858
+    },
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "bandwidth_mhz": 3,
+      "first": 30282,
+      "step": 1,
+      "last": 30359
+    }
+  ],
+  "n87": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 1055,
+      "step": 1,
+      "last": 1057
+    },
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "bandwidth_mhz": 3,
+      "first": 28743,
+      "step": 1,
+      "last": 28754
+    }
+  ],
+  "n88": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 1061,
+      "step": 1,
+      "last": 1062
+    },
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "bandwidth_mhz": 3,
+      "first": 28752,
+      "step": 1,
+      "last": 28764
+    }
+  ],
+  "n90": [
+    {
+      "scs": "30 kHz",
+      "pattern": "Case C",
+      "first": 6252,
+      "step": 1,
+      "last": 6714
+    }
+  ],
+  "n91": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 3572,
+      "step": 1,
+      "last": 3574
+    }
+  ],
+  "n92": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 3584,
+      "step": 1,
+      "last": 3787
+    }
+  ],
+  "n93": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 3572,
+      "step": 1,
+      "last": 3574
+    }
+  ],
+  "n94": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 3584,
+      "step": 1,
+      "last": 3787
+    }
+  ],
+  "n96": [
+    {
+      "scs": "30 kHz",
+      "pattern": "Case C",
+      "first": 9531,
+      "step": 1,
+      "last": 10363
+    }
+  ],
+  "n100": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 2303,
+      "step": 1,
+      "last": 2307
+    },
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 41638,
+      "step": 1,
+      "last": 41638,
+      "note": "Only applicable for 20 PRB transmission bandwidth configuration within 5 MHz channel with unpunctured PBCH defined in TS 38.211 [9] clause 7.4.3.1."
+    },
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "bandwidth_mhz": 3,
+      "first": 31240,
+      "step": 1,
+      "last": 31242
+    },
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "bandwidth_mhz": 3,
+      "first": 31244,
+      "step": 1,
+      "last": 31253
+    },
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "bandwidth_mhz": 3,
+      "note": "Only applicable for 12 PRB transmission bandwidth configuration within 3 MHz channel with punctured PBCH defined in TS 38.211 [9] clause 7.4.3.1.",
+      "first": 41637,
+      "step": 1,
+      "last": 41637
+    }
+  ],
+  "n101": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 4754,
+      "step": 1,
+      "last": 4768
+    },
+    {
+      "scs": "30 kHz",
+      "pattern": "Case C",
+      "first": 4760,
+      "step": 1,
+      "last": 4764
+    }
+  ],
+  "n102": [
+    {
+      "scs": "30 kHz",
+      "pattern": "Case C",
+      "first": 9531,
+      "step": 1,
+      "last": 9877
+    }
+  ],
+  "n104": [
+    {
+      "scs": "30 kHz",
+      "pattern": "Case C",
+      "first": 9882,
+      "step": 7,
+      "last": 10358
+    }
+  ],
+  "n105": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 1535,
+      "step": 1,
+      "last": 1624
+    }
+  ],
+  "n109": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 3584,
+      "step": 1,
+      "last": 3787
+    }
+  ],
+  "n257": [
+    {
+      "scs": "120 kHz",
+      "pattern": "Case D",
+      "first": 22388,
+      "step": 1,
+      "last": 22558
+    },
+    {
+      "scs": "240 kHz",
+      "pattern": "Case E",
+      "first": 22390,
+      "step": 2,
+      "last": 22556
+    }
+  ],
+  "n258": [
+    {
+      "scs": "120 kHz",
+      "pattern": "Case D",
+      "first": 22257,
+      "step": 1,
+      "last": 22443
+    },
+    {
+      "scs": "240 kHz",
+      "pattern": "Case E",
+      "first": 22258,
+      "step": 2,
+      "last": 22442
+    }
+  ],
+  "n259": [
+    {
+      "scs": "120 kHz",
+      "pattern": "Case D",
+      "first": 23140,
+      "step": 1,
+      "last": 23369
+    },
+    {
+      "scs": "240 kHz",
+      "pattern": "Case E",
+      "first": 23142,
+      "step": 2,
+      "last": 23368
+    }
+  ],
+  "n260": [
+    {
+      "scs": "120 kHz",
+      "pattern": "Case D",
+      "first": 22995,
+      "step": 1,
+      "last": 23166
+    },
+    {
+      "scs": "240 kHz",
+      "pattern": "Case E",
+      "first": 22996,
+      "step": 2,
+      "last": 23164
+    }
+  ],
+  "n261": [
+    {
+      "scs": "120 kHz",
+      "pattern": "Case D",
+      "first": 22446,
+      "step": 1,
+      "last": 22492
+    },
+    {
+      "scs": "240 kHz",
+      "pattern": "Case E",
+      "first": 22446,
+      "step": 2,
+      "last": 22490
+    }
+  ],
+  "n262": [
+    {
+      "scs": "120 kHz",
+      "pattern": "Case D",
+      "first": 23586,
+      "step": 1,
+      "last": 23641
+    },
+    {
+      "scs": "240 kHz",
+      "pattern": "Case E",
+      "first": 23588,
+      "step": 2,
+      "last": 23640
+    }
+  ],
+  "n263": [
+    {
+      "scs": "960 kHz",
+      "pattern": "Case G",
+      "first": 24162,
+      "step": 6,
+      "last": 24954
+    }
+  ],
+  "n106": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "bandwidth_mhz": 3,
+      "first": 31317,
+      "step": 1,
+      "last": 31329
+    }
+  ],
+  "n110": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "bandwidth_mhz": 3,
+      "first": 33802,
+      "step": 1,
+      "last": 33804
+    }
+  ],
+  "n256": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 5429,
+      "step": 1,
+      "last": 5494
+    },
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 37492,
+      "step": 1,
+      "last": 37629,
+      "bandwidth_mhz": 3
+    }
+  ],
+  "n255": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 3818,
+      "step": 1,
+      "last": 3892
+    },
+    {
+      "scs": "30 kHz",
+      "pattern": "Case B",
+      "first": 3824,
+      "step": 1,
+      "last": 3886
+    },
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 34267,
+      "step": 1,
+      "last": 34424,
+      "bandwidth_mhz": 3
+    }
+  ],
+  "n254": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 6215,
+      "step": 1,
+      "last": 6244
+    },
+    {
+      "scs": "30 kHz",
+      "pattern": "Case C",
+      "first": 6220,
+      "step": 1,
+      "last": 6238
+    },
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 39060,
+      "step": 1,
+      "last": 39129,
+      "bandwidth_mhz": 3
+    }
+  ],
+  "n253": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 3800,
+      "step": 1,
+      "last": 3807
+    }
+  ],
+  "n252": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 5456,
+      "step": 1,
+      "last": 5494
+    }
+  ],
+  "n251": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 3800,
+      "step": 1,
+      "last": 3892
+    },
+    {
+      "scs": "30 kHz",
+      "pattern": "Case B",
+      "first": 3806,
+      "step": 1,
+      "last": 3886
+    }
+  ],
+  "n250": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 3800,
+      "step": 1,
+      "last": 3892
+    },
+    {
+      "scs": "30 kHz",
+      "pattern": "Case B",
+      "first": 3806,
+      "step": 1,
+      "last": 3886
+    }
+  ],
+  "n248": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 12848,
+      "step": 1,
+      "last": 14268
+    },
+    {
+      "scs": "30 kHz",
+      "pattern": "Case C",
+      "first": 12850,
+      "step": 1,
+      "last": 14266
+    }
+  ],
+  "n247": [
+    {
+      "scs": "15 kHz",
+      "pattern": "Case A",
+      "first": 12848,
+      "step": 1,
+      "last": 14268
+    },
+    {
+      "scs": "30 kHz",
+      "pattern": "Case C",
+      "first": 12850,
+      "step": 1,
+      "last": 14266
+    }
+  ],
+  "n512": [
+    {
+      "scs": "120 kHz",
+      "pattern": "Case D",
+      "first": 17448,
+      "step": 12,
+      "last": 19428
+    },
+    {
+      "scs": "240 kHz",
+      "pattern": "Case E",
+      "first": 17472,
+      "step": 24,
+      "last": 19416
+    }
+  ],
+  "n511": [
+    {
+      "scs": "120 kHz",
+      "pattern": "Case D",
+      "first": 17448,
+      "step": 12,
+      "last": 19428
+    },
+    {
+      "scs": "240 kHz",
+      "pattern": "Case E",
+      "first": 17472,
+      "step": 24,
+      "last": 19416
+    }
+  ],
+  "n510": [
+    {
+      "scs": "120 kHz",
+      "pattern": "Case D",
+      "first": 17448,
+      "step": 12,
+      "last": 19428
+    },
+    {
+      "scs": "240 kHz",
+      "pattern": "Case E",
+      "first": 17472,
+      "step": 24,
+      "last": 19416
+    }
+  ],
+  "n509": [
+    {
+      "scs": "120 kHz",
+      "pattern": "Case D",
+      "first": 12864,
+      "step": 12,
+      "last": 14256
+    }
+  ],
+  "n508": [
+    {
+      "scs": "120 kHz",
+      "pattern": "Case D",
+      "first": 12864,
+      "step": 12,
+      "last": 14256
+    }
+  ]
+}
