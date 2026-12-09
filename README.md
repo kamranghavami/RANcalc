@@ -174,7 +174,8 @@ Re-run it if the design needs to change:
 ```
 
 The Windows `.exe` gets `icon.ico` embedded directly by PyInstaller
-(`icon=` in `ran_calc.spec`); Linux ELF binaries can't embed
+(`icon=` in `ran_calc.spec`, set only for Windows and macOS builds, so Linux
+builds do not print an "Ignoring icon" warning); Linux ELF binaries can't embed
 an icon resource the same way, so there `icon.png` is only used as the
 in-app window icon (bundled as app data, set via
 `QApplication.setWindowIcon` in `app/main.py`) - the taskbar/file-manager
@@ -271,7 +272,15 @@ this - it downloads the portable interpreter once (cached under
 `~/nr-channel-build-portable/.venv`, installs `requirements.txt` /
 `requirements-dev.txt`, and runs PyInstaller with `--distpath dist
 --workpath build/linux` so the output lands at `dist/RanCalc`
-next to the Windows `.exe`, if present.
+next to the Windows `.exe`, if present. The script clears `PYTHONPATH`
+first, so modules from other tools on your `PYTHONPATH` cannot replace the
+standard library or build dependencies in the executable.
+
+If the build machine lacks the X11 libraries listed in
+`docs/README-dist.txt`, PyInstaller prints `Library not found: could not
+resolve 'libxcb-...'` warnings. They do not change the executable: `ran_calc.spec`
+leaves those libraries to the target system either way (see the known
+issue below).
 
 With this approach, the actual minimum-glibc constraint on the final
 binary comes from the bundled PySide6/Qt shared libraries (currently

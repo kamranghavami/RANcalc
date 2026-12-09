@@ -82,5 +82,7 @@ exe = EXE(
     target_arch=None,
     codesign_identity=None,
     entitlements_file=None,
-    icon="app/assets/icon.ico",
+    # PyInstaller can embed an icon only on Windows and macOS; Linux uses the
+    # bundled icon.png as the window icon (app/main.py).
+    icon="app/assets/icon.ico" if sys.platform in ("win32", "darwin") else None,
 )

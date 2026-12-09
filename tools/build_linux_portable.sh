@@ -7,6 +7,11 @@
 # Run from WSL (or any Linux shell) with this repo checked out / mounted.
 set -euo pipefail
 
+# Use only the portable interpreter, the build venv and this repo. Inherited
+# PYTHONPATH entries are searched before both, so PyInstaller could bundle
+# unrelated modules from them.
+unset PYTHONPATH
+
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 if [[ $(uname -s) != Linux || $(uname -m) != x86_64 ]]; then
     echo "This build requires x86_64 Linux (native or WSL)." >&2
